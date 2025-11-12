@@ -1,0 +1,93 @@
+/*  BODY  */
+.bodybody{
+     background-image: linear-gradient(to right, #142bd883, white); /* Red to blue, left to right */ } 
+     
+/*  HEADER  */ 
+.logo{
+  size-adjust: 5px;
+  margin-left: 0vw;
+    margin-right: 0vw;
+}
+
+.Headercon{
+  display: flex; flex-direction: row; justify-content: space-between; max-width: 1920px;
+  margin-left: 5vw;
+  margin-right: 5vw;
+}
+
+.head{
+  height: 3vh;
+  justify-content: stretch;
+}
+
+
+.but1.red{
+  margin-top: 6px;
+  display:block;
+  background-color: rgb(158, 3, 3);
+  color: white; 
+  border: 0px;
+  margin-left: 30vw;
+}
+
+.p_hyp{
+display: flex; flex-direction: row; justify-content: space-between; gap: 4vw; 
+}
+
+.hyp{
+  font-size: 1em;
+}
+
+
+/*  HERO SECTION  */ 
+.dHero{
+  display: flex;
+  flex-direction: column;
+  margin: 5vw;
+  padding: 5vw;
+}
+
+.SUPER{
+  font-size: 14vw;
+  color: black;
+  text-align: left;
+  padding: 0;
+  margin-block-start: 0.0em;
+  margin-block-end: 0em;
+}
+
+.Subheading1{
+  display:flex;
+  flex-direction: column;
+}
+
+.sub1{
+  font-size: 1.5em;
+  color : black;
+  width: 70vw;
+  height: fit-content;
+  margin-bottom: 0;
+}
+
+.LOGO{
+  padding-top: 10px;
+  display:flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+.but1{
+  padding-top: 1vw;
+    padding-bottom: 1vw;
+  padding-left: 2vw;
+  padding-right: 2vw;
+  border-radius: 5px;
+  align-content: center;
+  background-color: black;
+  color: white; 
+}
+
+.imge{
+  width: 4vw;
+  margin-left: 1.5vw;
+}
+
